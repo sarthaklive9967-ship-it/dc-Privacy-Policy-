@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — [BOT / APP NAME]</title>
+<style>
+:root{color-scheme:light;--ink:#1e293b;--muted:#64748b;--line:#e2e8f0;--accent:#5865f2;--bg:#f8fafc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}.wrap{max-width:900px;margin:40px auto;padding:0 20px}.doc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(24px,5vw,56px);box-shadow:0 12px 35px rgba(15,23,42,.05)}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}h1{font-size:clamp(30px,5vw,42px);line-height:1.15;margin:10px 0}h2{font-size:21px;margin:30px 0 8px}p,li{color:#334155}small,.meta{color:var(--muted)}.notice{border-left:4px solid #f59e0b;background:#fffbeb;padding:14px 16px;border-radius:8px;margin:22px 0}.footer{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;font-size:14px;color:var(--muted)}a{color:var(--accent)}table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}th,td{text-align:left;vertical-align:top;border:1px solid var(--line);padding:10px}th{background:#f8fafc}
+</style>
+</head>
+<body><main class="wrap"><article class="doc">
+<div class="eyebrow">Legal · Privacy</div>
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>Application:</strong> [BOT / APP NAME] · <strong>Effective date:</strong> 23 December 2026 · <strong>Last updated:</strong> 23 December 2026</p>
+<div class="notice"><strong>Before publishing:</strong> Replace every bracketed placeholder and verify the described data flows, storage location, deletion process and retention schedule against the running source code and hosting setup. This policy must match what the Bot actually does.</div>
+
+<p>This Privacy Policy explains how <strong>[DEVELOPER OR LEGAL ENTITY NAME]</strong> (“we”, “us” or “our”) processes information through <strong>[BOT / APP NAME]</strong> (the “Bot”). Privacy questions and data requests can be sent to <strong>[SUPPORT / PRIVACY CONTACT EMAIL]</strong>.</p>
+
+<h2>1. Information the Bot processes</h2>
+<p>The Bot processes only information needed to provide its enabled server-notification and invite-statistics features. Depending on which features are enabled, this may include:</p>
+<table><thead><tr><th>Data category</th><th>Examples</th><th>Why it is used</th></tr></thead><tbody>
+<tr><td>Discord account and profile data</td><td>Discord user IDs, usernames, display names, avatar URLs and, when available, profile-banner URLs.</td><td>To identify members and render welcome, leave, ban and boost notifications.</td></tr>
+<tr><td>Server and channel data</td><td>Guild/server IDs, server name and configured notification-channel IDs.</td><td>To restrict operation to configured servers and post notifications in the selected channels.</td></tr>
+<tr><td>Join, leave and boost events</td><td>Member IDs, event timestamps, join/leave status, boost-start timestamp, total server boost count and boost level.</td><td>To create event notifications and display server statistics.</td></tr>
+<tr><td>Invite information</td><td>Invite code, invite usage count, inviter ID, joining member ID, account creation timestamp or derived account age, verification status and related timestamps.</td><td>To attribute invites and calculate pending and confirmed invite statistics under the configured invite rules.</td></tr>
+<tr><td>Moderation event information</td><td>Banned member ID, moderator ID when available, ban timestamp and reason when available from Discord audit-log information.</td><td>To publish ban notifications and maintain recorded ban statistics.</td></tr>
+<tr><td>Command interaction data</td><td>The user ID invoking <code>/invites</code> or <code>/topinvites</code>, and a selected member ID where the owner-only lookup feature is used.</td><td>To return the requested invite statistics and enforce owner-only access.</td></tr>
+<tr><td>Operational information</td><td>Application errors, event timestamps and diagnostic information needed to maintain the Bot.</td><td>To diagnose failures, protect reliability and prevent duplicate event processing.</td></tr>
+</tbody></table>
+<p>The Bot does not need ordinary message content to provide the features described here and is not designed to read or archive members’ ordinary chat messages. If this changes, this Policy must be updated before that functionality is enabled.</p>
+
+<h2>2. How information is obtained</h2>
+<ul>
+<li>From Discord through the Bot’s authorized Gateway events, API responses, interactions and, where permitted, server audit-log information.</li>
+<li>From server administrators who configure the Bot and provide server or channel settings.</li>
+<li>From the Bot’s own processing of events, such as comparing invite-use counts and recording verification status.</li>
+</ul>
+
+<h2>3. How information is used</h2>
+<p>We use the information only as needed to:</p>
+<ul>
+<li>Send member-join, member-leave, ban and enabled boost notifications to configured Discord channels.</li>
+<li>Identify an inviter when Discord provides reliable invite information and calculate invite statistics.</li>
+<li>Apply configured invite-counting safeguards, such as a minimum account age and a continuous-membership verification period.</li>
+<li>Respond to authorized invite-statistics commands and enforce server-owner restrictions.</li>
+<li>Prevent duplicate event processing, maintain the database, troubleshoot errors and protect the Bot from misuse.</li>
+<li>Comply with legal obligations and respond to valid requests.</li>
+</ul>
+<p>Invite attribution is not always possible. Vanity invites, missing metadata, simultaneous invite usage, unavailable permissions or API limitations may result in an “Unknown” inviter. The Bot does not intentionally infer a person’s real-world identity or whether two Discord accounts belong to the same person.</p>
+
+<h2>4. Where information is stored and who receives it</h2>
+<p>The Bot uses a SQLite database for the records needed by its enabled features. The database is stored on the computer or hosting server where the Bot is operated. If the Bot is hosted by a third-party infrastructure provider, that provider may process or access data as a service provider to the extent necessary to operate, secure or support the hosting service. The current hosting provider should be identified here before publication: <strong>[HOSTING PROVIDER AND COUNTRY, OR “RUN LOCALLY BY THE OPERATOR”]</strong>.</p>
+<p>The Bot sends notification content and interaction responses to Discord through Discord’s API. Messages posted in server channels can be seen by people who have permission to view those channels. Server administrators control channel permissions and should choose notification channels accordingly.</p>
+<p>We do not sell Discord API Data, use it for advertising, or disclose it to data brokers. We do not share it with unrelated third parties. Information may be disclosed if required by law or to protect the security and integrity of the Bot and its users, subject to applicable law.</p>
+
+<h2>5. Retention</h2>
+<p>We retain information only for as long as it is needed for the Bot’s stated functionality, to preserve the relevant statistics and records requested by the server, or to meet legal obligations. Pending invite-verification records are needed only until the verification process is completed, invalidated or otherwise resolved. Historical confirmed invite and moderation totals may remain while those statistics are enabled and needed by the server.</p>
+<p>When a server removes the Bot, the operator stops using that server’s data for active Bot functionality and deletes or anonymizes the server’s stored records within <strong>30 days</strong>, unless retention is required by law. Backup copies, if any, are removed through the normal backup rotation and no later than <strong>30 additional days</strong>. The operator must configure and follow a deletion and backup process that meets these periods before publishing this Policy.</p>
+
+<h2>6. Requests to access, correct or delete information</h2>
+<p>You may request access to, correction of or deletion of information processed by the Bot by emailing <strong>[SUPPORT / PRIVACY CONTACT EMAIL]</strong>. Include your Discord user ID, the relevant server name or ID, and a clear description of the request. Do not send passwords, bot tokens or other credentials.</p>
+<p>We may ask for reasonable information to verify and locate the relevant record. We will respond within the period required by applicable law. Some information may need to be retained where legally required or where necessary to establish, exercise or defend legal claims. Server administrators may also remove the Bot or ask the operator to delete server-specific data.</p>
+
+<h2>7. Security</h2>
+<p>We use reasonable technical and organizational measures appropriate to the Bot’s operation, such as limiting access to the Bot host and database, keeping credentials outside source code, restricting permissions and maintaining backups where appropriate. No system can be guaranteed completely secure. The operator should promptly investigate and address suspected unauthorized access and provide notices where required by law.</p>
+
+<h2>8. International processing</h2>
+<p>Discord and the Bot’s hosting provider may process information in countries other than your own. Where applicable, the operator will take steps required by relevant data-protection laws for such processing and transfers. The hosting provider and hosting country should be kept accurate in this Policy.</p>
+
+<h2>9. Children</h2>
+<p>The Bot is not directed to children below the minimum age permitted by Discord or applicable law. The operator does not knowingly seek to collect information from children below that minimum age. If you believe such information has been processed, contact us at the address below.</p>
+
+<h2>10. Changes to this Policy</h2>
+<p>We may update this Policy when the Bot’s functionality, data practices or legal requirements change. We will update the “Last updated” date and make the current version available at the same public URL. Material changes should be communicated through an appropriate server or application notice where required.</p>
+
+<h2>11. Contact</h2>
+<p>For privacy questions, access requests or deletion requests, contact: <strong>[SUPPORT / PRIVACY CONTACT EMAIL]</strong>.<br>Operator: <strong>[DEVELOPER OR LEGAL ENTITY NAME]</strong>.</p>
+
+<div class="footer">© 2026 [DEVELOPER OR LEGAL ENTITY NAME]. This Privacy Policy applies to [BOT / APP NAME] and does not replace Discord’s own Privacy Policy.</div>
+</article></main></body></html>
